@@ -33,7 +33,7 @@ function formatVolumeIssue() {
     <span set:html={formatVolumeIssue()} />
     {article.pages && <span>, {article.pages}</span>}.
     {(article.doi && (
-      <a href={`https://doi.org/${article.doi}`}>doi: {article.doi}</a>
+      <a href={`https://doi.org/${article.doi}`}> doi: {article.doi}</a>
     )) ||
       (article.url && <a href={article.url}> {article.url}</a>)}
   </div>
